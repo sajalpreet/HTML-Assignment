@@ -1,0 +1,17 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+h1 {
+    color: blue;
+}
+h2 {
+    color: darkgreen;
+}
+img {
+    width: 200px;
+}
+a {
+    text-decoration: none;
+    margin-right: 10px;
+}
